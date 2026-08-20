@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Art • Architects &amp; Contractors | Hisar</title>
+    <meta name="description" content="World-class interior design, architecture and construction services in Hisar, Haryana. Custom homes, 3D visualization, Vastu compliant designs. Book your free consultation today.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Inter:wght@400;500;600&amp;display=swap');
+        
+        :root {
+            --accent: 197 68 45;
+        }
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(44, 33, 27, 0.45), rgba(44, 33, 27, 0.55)), url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+        }
+
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: rgb(197 68 45);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .gallery-img {
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        
+        .gallery-img:hover {
+            transform: scale(1.08);
+            filter: brightness(1.1);
+        }
+
+        .section-header {
+            position: relative;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: rgb(197 68 45);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .process-step {
+            transition: all 0.3s ease;
+        }
+
+        .hero-text {
+            animation: fadeInUp 1s ease forwards;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: rgb(197 68 45);
+            z-index: 50;
+        }
+
+        .map-container {
+            filter: contrast(1.1) saturate(1.15);
+        }
+    </style>
+</head>
+<body class="tail-container text-neutral-800 overflow-x-hidden">
+    <!-- PROGRESS BAR -->
+    <div id="progress-bar" class="scroll-progress w-0"></div>
+
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-neutral-200 sticky top-0 z-50 shadow-sm">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-6 py-5 flex items-center justify-between">
+                <!-- LOGO -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-9 h-9 bg-[#C5442D] rounded-2xl flex items-center justify-center text-white text-3xl leading-none pt-1">🏛️</div>
+                    <div>
+                        <span class="heading-font text-3xl tracking-tighter font-semibold text-[#2C211B]">BUILD</span>
+                        <span class="heading-font text-3xl tracking-tighter font-semibold text-[#C5442D]">ART</span>
+                    </div>
+                    <div class="hidden sm:block ml-2 pl-3 border-l text-[10px] leading-none">
+                        <div class="text-neutral-400 text-xs">EST 2014</div>
+                        <div class="text-[#C5442D] text-[10px] tracking-[1px]">HISAR</div>
+                    </div>
+                </div>
+
+                <!-- DESKTOP MENU -->
+                <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="#about" onclick="smoothScrollTo('about')" class="nav-link text-neutral-700 hover:text-[#C5442D]">About</a>
+                    <a href="#services" onclick="smoothScrollTo('services')" class="nav-link text-neutral-700 hover:text-[#C5442D]">Services</a>
+                    <a href="#process" onclick="smoothScrollTo('process')" class="nav-link text-neutral-700 hover:text-[#C5442D]">Process</a>
+                    <a href="#gallery" onclick="smoothScrollTo('gallery')" class="nav-link text-neutral-700 hover:text-[#C5442D]">Gallery</a>
+                    <a href="#testimonials" onclick="smoothScrollTo('testimonials')" class="nav-link text-neutral-700 hover:text-[#C5442D]">Stories</a>
+                    <a href="#contact" onclick="smoothScrollTo('contact')" class="nav-link text-neutral-700 hover:text-[#C5442D]">Contact</a>
+                </div>
+
+                <div class="flex items-center gap-x-4">
+                    <a href="tel:9467050800" 
+                       class="hidden sm:flex items-center gap-x-2 bg-white border border-[#C5442D] hover:bg-[#C5442D] hover:text-white transition-colors text-[#C5442D] px-5 py-2.5 rounded-3xl text-sm font-semibold">
+                        <i class="fa-solid fa-phone text-xs"></i>
+                        <span>94670 50800</span>
+                    </a>
+                    
+                    <button onclick="showBookingModal()"
+                            class="px-6 py-3 bg-[#C5442D] hover:bg-[#A63A23] transition-all text-white text-sm font-semibold rounded-3xl flex items-center gap-x-2 shadow-inner">
+                        <i class="fa-solid fa-calendar-day"></i>
+                        <span class="hidden sm:inline">Book Free Consult</span>
+                        <span class="sm:hidden">Consult</span>
+                    </button>
+                    
+                    <!-- MOBILE HAMBURGER -->
+                    <button id="mobile-menu-btn"
+                            class="md:hidden w-11 h-11 flex items-center justify-center text-2xl text-neutral-700">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- MOBILE MENU -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t py-4 px-6">
+            <div class="flex flex-col gap-y-6 text-lg">
+                <a href="#about" onclick="toggleMobileMenu()" class="font-medium text-neutral-700">About Us</a>
+                <a href="#services" onclick="toggleMobileMenu()" class="font-medium text-neutral-700">Our Services</a>
+                <a href="#process" onclick="toggleMobileMenu()" class="font-medium text-neutral-700">Our Process</a>
+                <a href="#gallery" onclick="toggleMobileMenu()" class="font-medium text-neutral-700">Project Gallery</a>
+                <a href="#testimonials" onclick="toggleMobileMenu()" class="font-medium text-neutral-700">Client Stories</a>
+                <a href="#contact" onclick="toggleMobileMenu()" class="font-medium text-neutral-700">Get In Touch</a>
+                
+                <div class="pt-6 border-t">
+                    <a href="tel:9467050800" 
+                       class="flex items-center justify-center gap-x-3 w-full py-4 bg-neutral-100 hover:bg-neutral-200 transition-colors rounded-3xl text-[#C5442D]">
+                        <i class="fa-solid fa-phone"></i>
+                        <span class="font-semibold">Call 94670 50800</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="hero" class="hero-bg h-screen flex items-center relative">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12 lg:px-20 z-10">
+            <div class="max-w-2xl hero-text">
+                <div class="inline-flex items-center gap-x-2 bg-white/90 text-[#C5442D] text-xs font-medium tracking-widest px-5 py-3 rounded-3xl mb-6 shadow">
+                    <div class="w-2 h-2 bg-[#C5442D] rounded-full animate-pulse"></div>
+                    HISAR, HARYANA
+                </div>
+                
+                <h1 class="heading-font text-6xl md:text-7xl text-white leading-none tracking-tighter font-medium mb-4">
+                    DESIGN THAT<br>INSPIRES.<br>SPACES THAT<br>ENDURE.
+                </h1>
+                
+                <p class="text-xl text-white/90 max-w-md mb-10">
+                    World-class interior &amp; architectural design for your home. 
+                    Family-focused. Budget conscious. Delivered with integrity.
+                </p>
+                
+                <div class="flex flex-wrap items-center gap-4">
+                    <button onclick="smoothScrollTo('contact')"
+                            class="px-8 py-5 bg-white text-[#2C211B] font-semibold rounded-3xl flex items-center gap-x-3 hover:shadow-2xl transition-all group">
+                        <span>BOOK FREE CONSULTATION</span>
+                        <span class="block w-3 h-px bg-neutral-400 group-active:w-6 transition-all"></span>
+                    </button>
+                    
+                    <div onclick="smoothScrollTo('gallery')" 
+                         class="cursor-pointer border border-white/60 hover:border-white text-white px-7 py-5 rounded-3xl flex items-center gap-x-2 text-sm font-medium transition-all">
+                        <i class="fa-solid fa-images"></i>
+                        <span>VIEW WORK</span>
+                    </div>
+                </div>
+                
+                <div class="mt-16 flex items-center gap-x-8 text-white">
+                    <div class="flex items-center">
+                        <div class="flex -space-x-4">
+                            <div class="w-7 h-7 bg-white/30 backdrop-blur rounded-2xl border border-white flex items-center justify-center text-[10px]">★</div>
+                            <div class="w-7 h-7 bg-white/30 backdrop-blur rounded-2xl border border-white flex items-center justify-center text-[10px]">★</div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-x-1 text-amber-300">
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star text-xs"></i>
+                            <i class="fa-solid fa-star-half text-xs"></i>
+                        </div>
+                        <div class="text-xs tracking-wider text-white/70">4.7 • 70 REVIEWS</div>
+                    </div>
+                    
+                    <div class="h-8 w-px bg-white/30"></div>
+                    
+                    <a href="tel:9467050800" class="flex items-center gap-x-3 group">
+                        <div class="w-10 h-10 rounded-2xl bg-white/10 flex items-center justify-center backdrop-blur border border-white/30 group-active:scale-95 transition-transform">
+                            <i class="fa-solid fa-phone text-white"></i>
+                        </div>
+                        <div class="text-sm">
+                            <div class="text-white/70 text-xs">Call us now</div>
+                            <div class="font-mono text-lg font-medium text-white">94670 50800</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- HERO RIGHT INFO -->
+        <div class="hidden xl:flex absolute bottom-12 right-12 bg-white rounded-3xl shadow-xl p-6 max-w-[210px]">
+            <div class="flex gap-x-5">
+                <div>
+                    <i class="fa-solid fa-house text-4xl text-[#C5442D]/80"></i>
+                </div>
+                <div class="text-xs leading-tight">
+                    <div class="uppercase font-medium text-neutral-500">Free in-office</div>
+                    <div class="text-[#2C211B] text-lg heading-font tracking-tighter">Consultation</div>
+                    <div class="text-neutral-400 mt-6 text-[10px]">SSB 17, Ganesh Market<br>Bhamashah Nagar, Hisar</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SCROLL INDICATOR -->
+        <div class="absolute bottom-10 left-1/2 hidden md:flex flex-col items-center text-white/60 text-[10px] tracking-[2px]">
+            <div class="mb-3">SCROLL TO EXPLORE</div>
+            <div class="w-px h-12 bg-gradient-to-b from-transparent via-white/40 to-transparent"></div>
+        </div>
+        
+        <!-- TRUST BAR -->
+        <div class="absolute bottom-0 left-0 right-0 bg-white/90 py-4 hidden md:block">
+            <div class="max-w-screen-2xl mx-auto px-8 flex items-center justify-center gap-x-10 text-xs">
+                <div class="flex items-center gap-x-5">
+                    <i class="fa-solid fa-leaf text-emerald-600"></i>
+                    <div>
+                        <div class="font-semibold text-neutral-800">VASTU COMPLIANT</div>
+                        <div class="text-neutral-400 text-[10px]">Designs rooted in tradition</div>
+                    </div>
+                </div>
+                <div class="h-5 border-r border-neutral-200"></div>
+                <div class="flex items-center gap-x-5">
+                    <i class="fa-solid fa-ruler-combined text-amber-700"></i>
+                    <div>
+                        <div class="font-semibold text-neutral-800">3D VISUALIZATION</div>
+                        <div class="text-neutral-400 text-[10px]">See before you build</div>
+                    </div>
+                </div>
+                <div class="h-5 border-r border-neutral-200"></div>
+                <div class="flex items-center gap-x-5">
+                    <i class="fa-solid fa-hard-hat text-[#C5442D]"></i>
+                    <div>
+                        <div class="font-semibold text-neutral-800">END-TO-END</div>
+                        <div class="text-neutral-400 text-[10px]">Design + Build</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="absolute top-8 right-8 bg-white rounded-3xl px-5 py-3 text-xs flex items-center gap-x-2 shadow-inner">
+            <div class="px-3 py-1 bg-emerald-100 text-emerald-700 rounded-3xl text-[10px] font-medium flex items-center">
+                <span class="relative flex h-2 w-2 mr-1">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                </span>
+                OPEN TODAY
+            </div>
+            <div class="text-neutral-400 text-[10px]">9am - 6pm</div>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-24 bg-[#F9F4ED]">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-12 gap-16 items-center">
+                <!-- LEFT IMAGE -->
+                <div class="md:col-span-5">
+                    <div class="aspect-square rounded-3xl overflow-hidden border border-[#EDE4D7] shadow-inner relative">
+                        <img src="https://picsum.photos/id/160/800/800" alt="Build Art Studio" 
+                             class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-br from-[#C5442D]/10 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent h-1/2"></div>
+                        <div class="absolute bottom-8 left-8 text-white">
+                            <div class="uppercase text-amber-200 text-xs tracking-widest mb-1">Hisar • Haryana</div>
+                            <div class="heading-font text-4xl">Crafting homes since 2014</div>
+                        </div>
+                        
+                        <!-- OVERLAY LABEL -->
+                        <div class="absolute top-8 right-8 bg-white text-[#2C211B] text-xs px-6 py-6 rounded-3xl shadow flex flex-col items-center justify-center text-center leading-none">
+                            <div class="text-5xl font-light text-[#C5442D]">70</div>
+                            <div class="text-[10px] font-medium tracking-widest mt-1">HAPPY</div>
+                            <div class="text-[10px] font-medium tracking-widest -mt-1">FAMILIES</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- CONTENT -->
+                <div class="md:col-span-7">
+                    <div class="max-w-lg">
+                        <span class="px-4 py-2 text-xs font-medium bg-white inline-block rounded-3xl border border-[#EDE4D7]">WELCOME TO BUILD ART</span>
+                        
+                        <h2 class="heading-font text-5xl leading-none tracking-tighter text-[#2C211B] mt-5 mb-8">
+                            Beautiful homes begin with thoughtful conversations
+                        </h2>
+                        
+                        <div class="prose text-neutral-600">
+                            <p class="text-lg">
+                                We are a family-run team of architects, interior designers and contractors based in Hisar, Haryana. 
+                                Our approach blends modern aesthetics with traditional values — creating warm, functional spaces that 
+                                respect Vastu principles while staying within your budget.
+                            </p>
+                            <p>
+                                Whether it's a complete home build, a kitchen renovation, or a luxurious office interior, we offer 
+                                complete end-to-end services. From the first sketch to the final coat of paint, we handle everything 
+                                so you don't have to.
+                            </p>
+                        </div>
+                        
+                        <div class="flex items-center gap-x-8 mt-12">
+                            <div>
+                                <div class="flex items-center gap-x-px">
+                                    <div class="text-[#C5442D] text-6xl font-light">4</div>
+                                    <div class="text-[#C5442D] text-6xl font-light">.</div>
+                                    <div class="text-[#C5442D] text-6xl font-light">7</div>
+                                </div>
+                                <div class="text-xs text-neutral-400 -mt-3">Google rating</div>
+                            </div>
+                            
+                            <div class="text-neutral-400 text-sm max-w-[170px]">
+                                "We don't just build houses.<br>We create legacies for families."
+                                <div class="text-[#C5442D] text-xs mt-6">— Amit &amp; Priyanka, Founders</div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-16 grid grid-cols-3 gap-6 text-center">
+                            <div class="bg-white rounded-3xl p-6 shadow">
+                                <div class="text-[#C5442D] text-3xl mb-1">42</div>
+                                <div class="text-xs font-medium">Projects completed</div>
+                            </div>
+                            <div class="bg-white rounded-3xl p-6 shadow">
+                                <div class="text-[#C5442D] text-3xl mb-1">18</div>
+                                <div class="text-xs font-medium">Cities served</div>
+                            </div>
+                            <div class="bg-white rounded-3xl p-6 shadow">
+                                <div class="text-[#C5442D] text-3xl mb-1">9</div>
+                                <div class="text-xs font-medium">Team members</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <span class="text-[#C5442D] text-sm font-semibold tracking-widest">WHAT WE OFFER</span>
+                    <h2 class="heading-font text-5xl tracking-tighter text-[#2C211B]">Services</h2>
+                </div>
+                <a onclick="smoothScrollTo('contact')" 
+                   class="hidden md:flex items-center text-sm gap-x-2 text-neutral-500 hover:text-[#C5442D]">
+                    <span>START A PROJECT</span> 
+                    <i class="fa-solid fa-arrow-right text-xs"></i>
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div onclick="viewServiceDetail(1)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer group">
+                    <div class="w-12 h-12 bg-orange-100 text-[#C5442D] flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-couch text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">Interior Design</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Personalized layouts, material selection, lighting plans and custom furniture curation.
+                    </div>
+                    <div class="text-[#C5442D] text-xs mt-8 flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        LEARN MORE
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div onclick="viewServiceDetail(2)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer group">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-700 flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-compass text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">Vastu &amp; Architecture</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Architectural planning with ancient Vastu principles for harmony and prosperity.
+                    </div>
+                    <div class="text-[#C5442D] text-xs mt-8 flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        LEARN MORE
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div onclick="viewServiceDetail(3)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer group">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-drafting-compass text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">Structural Design</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Safe, strong and efficient structural engineering for residential and commercial projects.
+                    </div>
+                    <div class="text-[#C5442D] text-xs mt-8 flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        LEARN MORE
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div onclick="viewServiceDetail(4)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer group">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-700 flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-cube text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">3D Visualization</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Photorealistic 3D renders, walkthroughs and virtual reality previews of your future space.
+                    </div>
+                    <div class="text-[#C5442D] text-xs mt-8 flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        LEARN MORE
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div onclick="viewServiceDetail(5)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer group">
+                    <div class="w-12 h-12 bg-amber-100 text-amber-700 flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-file-lines text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">Working Drawings</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Detailed electrical, plumbing, door-window and finishing drawings for flawless execution.
+                    </div>
+                    <div class="text-[#C5442D] text-xs mt-8 flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        LEARN MORE
+                    </div>
+                </div>
+                
+                <!-- Service 6 -->
+                <div onclick="viewServiceDetail(6)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer group">
+                    <div class="w-12 h-12 bg-rose-100 text-rose-600 flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-stamp text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">Submission Drawings</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Municipal and regulatory drawings prepared for swift approvals and clearances.
+                    </div>
+                    <div class="text-[#C5442D] text-xs mt-8 flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        LEARN MORE
+                    </div>
+                </div>
+                
+                <!-- Service 7 -->
+                <div onclick="viewServiceDetail(7)" class="service-card bg-white border border-neutral-100 rounded-3xl p-7 cursor-pointer col-span-2 md:col-span-1 lg:col-span-1 group">
+                    <div class="w-12 h-12 bg-teal-100 text-teal-700 flex items-center justify-center rounded-2xl mb-8 group-active:scale-90 transition-transform">
+                        <i class="fa-solid fa-trowel-bricks text-3xl"></i>
+                    </div>
+                    <div class="heading-font text-2xl text-[#2C211B] mb-2">Full Construction</div>
+                    <div class="text-neutral-500 text-sm leading-tight">
+                        Turnkey project management. We build your dream with quality materials and skilled craftsmen.
+                    </div>
+                    <div class="mt-auto pt-12 text-[#C5442D] text-xs flex items-center gap-x-2">
+                        <span class="block w-8 h-px bg-current"></span>
+                        START BUILDING
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="py-24 bg-[#2C211B] text-white">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-12 gap-x-20">
+                <div class="md:col-span-5">
+                    <div class="sticky top-28">
+                        <span class="text-amber-300 text-xs uppercase font-medium">4 SIMPLE STEPS</span>
+                        <h2 class="heading-font text-5xl text-white tracking-tighter leading-none mt-3">
+                            From dream to reality in four phases
+                        </h2>
+                        <p class="text-neutral-300 mt-6 max-w-xs">
+                            Our proven process ensures clarity at every stage and a home you will love for decades.
+                        </p>
+                        
+                        <div class="hidden md:flex items-center gap-4 mt-16">
+                            <div class="text-xs bg-white/10 px-5 py-6 rounded-3xl">
+                                <span class="font-semibold text-amber-200">01 — 04</span>
+                            </div>
+                            <div onclick="smoothScrollTo('contact')" 
+                                 class="cursor-pointer border border-white/30 hover:border-white transition-colors px-8 py-7 rounded-3xl text-sm flex-1 text-center">
+                                START YOUR JOURNEY TODAY
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- STEPS -->
+                <div class="md:col-span-7 mt-10 md:mt-0">
+                    <div class="space-y-16">
+                        <!-- Step -->
+                        <div class="process-step flex gap-8 group">
+                            <div class="w-10 h-10 flex-shrink-0 bg-white text-[#2C211B] font-semibold text-xl flex items-center justify-center rounded-2xl shadow-inner">1</div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-baseline">
+                                    <div class="heading-font text-3xl text-white">Discovery &amp; Consultation</div>
+                                    <div class="text-xs font-medium bg-white/10 px-4 py-2 rounded-3xl text-amber-200">1 WEEK</div>
+                                </div>
+                                <div class="text-neutral-400 mt-3 text-[15.2px]">
+                                    We visit your site or you visit our studio in Bhamashah Nagar. We listen to your vision, 
+                                    lifestyle needs, and budget.
+                                </div>
+                                <div class="h-px bg-white/10 my-8"></div>
+                                <div class="flex items-center text-xs text-amber-300">
+                                    <i class="fa-solid fa-check mr-4"></i>
+                                    <span>Site measurement</span>
+                                    <i class="fa-solid fa-check mx-4"></i>
+                                    <span>Budget alignment</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step -->
+                        <div class="process-step flex gap-8 group">
+                            <div class="w-10 h-10 flex-shrink-0 bg-white text-[#2C211B] font-semibold text-xl flex items-center justify-center rounded-2xl shadow-inner">2</div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-baseline">
+                                    <div class="heading-font text-3xl text-white">Concept &amp; Design</div>
+                                    <div class="text-xs font-medium bg-white/10 px-4 py-2 rounded-3xl text-amber-200">3-4 WEEKS</div>
+                                </div>
+                                <div class="text-neutral-400 mt-3 text-[15.2px]">
+                                    Multiple design options presented with mood boards, floor plans and preliminary 3D views. 
+                                    Vastu consultation included.
+                                </div>
+                                <div class="mt-7 inline-flex items-center gap-2 bg-white/5 rounded-3xl pl-2 pr-7 py-2 text-xs">
+                                    <div class="bg-white text-black rounded-3xl px-4 py-3">3 OPTIONS</div>
+                                    <div>ITERATE UNTIL PERFECT</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step -->
+                        <div class="process-step flex gap-8 group">
+                            <div class="w-10 h-10 flex-shrink-0 bg-white text-[#2C211B] font-semibold text-xl flex items-center justify-center rounded-2xl shadow-inner">3</div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-baseline">
+                                    <div class="heading-font text-3xl text-white">Visualization &amp; Approval</div>
+                                    <div class="text-xs font-medium bg-white/10 px-4 py-2 rounded-3xl text-amber-200">2 WEEKS</div>
+                                </div>
+                                <div class="text-neutral-400 mt-3 text-[15.2px]">
+                                    Final 3D photorealistic renders, detailed drawings, material samples and cost estimates. 
+                                    Final sign-off before construction begins.
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Step -->
+                        <div class="process-step flex gap-8 group">
+                            <div class="w-10 h-10 flex-shrink-0 bg-white text-[#2C211B] font-semibold text-xl flex items-center justify-center rounded-2xl shadow-inner">4</div>
+                            <div class="flex-1">
+                                <div class="flex justify-between items-baseline">
+                                    <div class="heading-font text-3xl text-white">Build &amp; Handover</div>
+                                    <div class="text-xs font-medium bg-white/10 px-4 py-2 rounded-3xl text-amber-200">8-20 WEEKS</div>
+                                </div>
+                                <div class="text-neutral-400 mt-3 text-[15.2px]">
+                                    Expert construction team executes the project with weekly updates, quality checks and 
+                                    final walkthrough before handing over the keys.
+                                </div>
+                                <div class="mt-8 text-xs bg-white text-[#2C211B] inline-flex items-center gap-x-3 px-5 h-9 rounded-3xl">
+                                    <span class="uppercase font-medium">100% transparent</span>
+                                    <span class="text-emerald-500">●</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-20 bg-[#F9F4ED]">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="flex justify-between items-baseline mb-8">
+                <div class="heading-font text-4xl tracking-tighter">Recent Projects</div>
+                <button onclick="viewAllProjects()" 
+                        class="text-xs flex items-center gap-x-2 hover:text-[#C5442D]">
+                    <span>ALL PROJECTS IN HISAR</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </button>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Gallery item -->
+                <div class="group relative overflow-hidden rounded-3xl aspect-video">
+                    <img src="https://picsum.photos/id/1015/600/400" alt="Modern Living Room" 
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 h-2/3"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <div class="text-xs opacity-70">RESIDENCE • 2024</div>
+                        <div class="heading-font">The Oak House</div>
+                    </div>
+                    <div class="absolute top-6 right-6 text-[10px] bg-white/90 text-neutral-700 px-3 py-1 rounded-3xl">Interior</div>
+                </div>
+                
+                <!-- Gallery item -->
+                <div class="group relative overflow-hidden rounded-3xl aspect-video">
+                    <img src="https://picsum.photos/id/201/600/400" alt="Luxury Kitchen" 
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 h-2/3"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <div class="text-xs opacity-70">KITCHEN • 2023</div>
+                        <div class="heading-font">Spice Haven</div>
+                    </div>
+                    <div class="absolute top-6 right-6 text-[10px] bg-white/90 text-neutral-700 px-3 py-1 rounded-3xl">Vastu</div>
+                </div>
+                
+                <!-- Gallery item -->
+                <div class="group relative overflow-hidden rounded-3xl aspect-video">
+                    <img src="https://picsum.photos/id/29/600/400" alt="Contemporary Facade" 
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 h-2/3"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <div class="text-xs opacity-70">VILLA • 2024</div>
+                        <div class="heading-font">Horizon Villa</div>
+                    </div>
+                    <div class="absolute top-6 right-6 text-[10px] bg-white/90 text-neutral-700 px-3 py-1 rounded-3xl">Exterior</div>
+                </div>
+                
+                <!-- Gallery item -->
+                <div class="group relative overflow-hidden rounded-3xl aspect-video">
+                    <img src="https://picsum.photos/id/318/600/400" alt="Bedroom Retreat" 
+                         class="gallery-img w-full h-full object-cover">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 h-2/3"></div>
+                    <div class="absolute bottom-6 left-6 text-white">
+                        <div class="text-xs opacity-70">BEDROOM • 2023</div>
+                        <div class="heading-font">Serenity Suite</div>
+                    </div>
+                    <div class="absolute top-6 right-6 text-[10px] bg-white/90 text-neutral-700 px-3 py-1 rounded-3xl">3D Render</div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <button onclick="viewAllProjects()" 
+                        class="mx-auto text-sm border border-neutral-300 hover:border-[#C5442D] text-neutral-500 px-8 py-4 rounded-3xl flex items-center gap-x-3 transition-colors">
+                    <span>BROWSE ENTIRE PORTFOLIO (28)</span>
+                    <i class="fa-solid fa-chevron-down text-xs"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="py-24 bg-white">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-12 gap-10">
+                <div class="md:col-span-4">
+                    <div class="max-w-xs">
+                        <span class="inline-flex px-5 py-2 bg-[#F9F4ED] text-[#C5442D] text-xs rounded-3xl items-center gap-x-2">
+                            <i class="fa-solid fa-quote-left"></i>
+                            <span>CLIENT VOICES</span>
+                        </span>
+                        <h2 class="heading-font text-5xl tracking-[-2px] text-[#2C211B] mt-6 leading-none">
+                            Real families. Real transformations.
+                        </h2>
+                    </div>
+                </div>
+                
+                <div class="md:col-span-8">
+                    <div id="testimonial-slider" class="overflow-hidden">
+                        <div id="testimonial-track" class="flex transition-transform duration-700">
+                            <!-- Testimonial 1 -->
+                            <div class="min-w-full px-2">
+                                <div class="bg-[#F9F4ED] rounded-3xl p-10">
+                                    <div class="flex gap-x-1 text-amber-400 mb-6">
+                                        ★★★★☆
+                                    </div>
+                                    <div class="italic text-xl leading-tight text-neutral-700">
+                                        "Build Art completely redesigned our 25 year old house. The 3D renders helped us make confident decisions. 
+                                        Their team was professional and finished 10 days ahead of schedule. We couldn't be happier."
+                                    </div>
+                                    <div class="flex items-center gap-x-4 mt-12">
+                                        <div class="w-9 h-9 bg-neutral-300 rounded-2xl"></div>
+                                        <div>
+                                            <div class="font-semibold">Dr. Meena Gupta</div>
+                                            <div class="text-xs text-neutral-500">Azad Nagar, Hisar • Renovation 2024</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 2 -->
+                            <div class="min-w-full px-2">
+                                <div class="bg-[#F9F4ED] rounded-3xl p-10">
+                                    <div class="flex gap-x-1 text-amber-400 mb-6">
+                                        ★★★★★
+                                    </div>
+                                    <div class="italic text-xl leading-tight text-neutral-700">
+                                        "From the very first meeting they understood exactly what we wanted. The vastu consultation was a game changer. 
+                                        Our new home feels peaceful and the construction quality is top class. Thank you Build Art!"
+                                    </div>
+                                    <div class="flex items-center gap-x-4 mt-12">
+                                        <div class="w-9 h-9 bg-amber-200 rounded-2xl"></div>
+                                        <div>
+                                            <div class="font-semibold">Vikram &amp; Suman Rao</div>
+                                            <div class="text-xs text-neutral-500">Model Town, Hisar • New Construction</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 3 -->
+                            <div class="min-w-full px-2">
+                                <div class="bg-[#F9F4ED] rounded-3xl p-10">
+                                    <div class="flex gap-x-1 text-amber-400 mb-6">
+                                        ★★★★☆
+                                    </div>
+                                    <div class="italic text-xl leading-tight text-neutral-700">
+                                        "The attention to detail is remarkable. They helped us choose every tile, every light fixture. Our office looks like it belongs in a magazine. 
+                                        Best decision we made for our business."
+                                    </div>
+                                    <div class="flex items-center gap-x-4 mt-12">
+                                        <div class="w-9 h-9 bg-sky-200 rounded-2xl"></div>
+                                        <div>
+                                            <div class="font-semibold">Ramesh Khanna</div>
+                                            <div class="text-xs text-neutral-500">Commercial • 2023</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Slider controls -->
+                    <div class="flex items-center justify-end gap-x-4 mt-8">
+                        <button onclick="prevTestimonial()" 
+                                class="w-11 h-11 border flex items-center justify-center rounded-2xl text-neutral-400 hover:text-[#C5442D]">
+                            ←
+                        </button>
+                        <button onclick="nextTestimonial()" 
+                                class="w-11 h-11 border flex items-center justify-center rounded-2xl text-neutral-400 hover:text-[#C5442D]">
+                            →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <div class="bg-[#C5442D] py-7">
+        <div class="max-w-screen-2xl mx-auto px-6 text-white flex flex-col md:flex-row items-center justify-between gap-y-4">
+            <div class="flex items-center gap-x-4">
+                <i class="fa-solid fa-gift text-3xl"></i>
+                <div class="text-sm md:text-base font-light">First 10 clients in 2025 get a complimentary 3D walkthrough video</div>
+            </div>
+            <button onclick="showBookingModal()" 
+                    class="bg-white text-[#C5442D] font-semibold px-8 py-4 rounded-3xl text-sm flex items-center gap-x-3 hover:scale-105 active:scale-95 transition-all">
+                CLAIM YOUR CONSULTATION
+                <span class="text-xl leading-none">→</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="grid lg:grid-cols-5 gap-16">
+                <!-- FORM -->
+                <div class="lg:col-span-3">
+                    <h2 class="heading-font text-5xl text-[#2C211B]">Let's build something beautiful together</h2>
+                    <p class="text-neutral-500 mt-4 max-w-xs">Share your project idea and our team will get back to you within 24 hours.</p>
+                    
+                    <form id="contact-form" onsubmit="handleSubmit(event)" class="mt-10">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-medium mb-2 text-neutral-400">YOUR NAME</label>
+                                <input id="name" type="text" required
+                                       class="w-full border border-neutral-200 focus:border-[#C5442D] rounded-3xl px-6 py-6 outline-none text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-medium mb-2 text-neutral-400">PHONE</label>
+                                <input id="phone" type="tel" required
+                                       class="w-full border border-neutral-200 focus:border-[#C5442D] rounded-3xl px-6 py-6 outline-none text-sm">
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <label class="block text-xs font-medium mb-2 text-neutral-400">PROJECT TYPE</label>
+                            <div class="flex gap-2 flex-wrap">
+                                <label onclick="selectProjectType(this)" class="project-type-tag active px-6 py-3 text-xs border border-neutral-300 rounded-3xl cursor-pointer">New Home</label>
+                                <label onclick="selectProjectType(this)" class="project-type-tag px-6 py-3 text-xs border border-neutral-300 rounded-3xl cursor-pointer">Renovation</label>
+                                <label onclick="selectProjectType(this)" class="project-type-tag px-6 py-3 text-xs border border-neutral-300 rounded-3xl cursor-pointer">Commercial</label>
+                                <label onclick="selectProjectType(this)" class="project-type-tag px-6 py-3 text-xs border border-neutral-300 rounded-3xl cursor-pointer">Interior Only</label>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6">
+                            <label class="block text-xs font-medium mb-2 text-neutral-400">TELL US MORE</label>
+                            <textarea id="message" rows="5" placeholder="I want to renovate my 3BHK apartment..."
+                                      class="w-full border border-neutral-200 focus:border-[#C5442D] rounded-3xl px-6 py-6 outline-none text-sm resize-none"></textarea>
+                        </div>
+                        
+                        <button type="submit"
+                                class="mt-8 w-full md:w-auto bg-[#2C211B] text-white px-16 py-6 rounded-3xl text-sm font-semibold flex items-center justify-center gap-x-4 hover:bg-black transition-colors">
+                            SEND MESSAGE
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <!-- INFO + MAP -->
+                <div class="lg:col-span-2 bg-[#F9F4ED] rounded-3xl p-8 lg:p-10 flex flex-col">
+                    <div>
+                        <div class="flex items-center justify-between">
+                            <div class="text-xs uppercase font-medium text-neutral-500">Visit our studio</div>
+                            <div onclick="window.open('https://maps.google.com/maps?q=SSB+17+Ganesh+Market+Bhamashah+Nagar+Hisar', '_blank')" 
+                                 class="cursor-pointer text-[#C5442D] text-xs flex items-center">
+                                DIRECTIONS 
+                                <span class="ml-2 text-lg leading-none">↗</span>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-3 text-[#2C211B]">
+                            <span class="font-semibold heading-font text-2xl">BUILD ART</span><br>
+                            SSB 17, Ganesh Market<br>
+                            Bhamashah Nagar, Hisar<br>
+                            Haryana 125001
+                        </div>
+                        
+                        <a href="tel:9467050800" class="mt-8 flex items-center gap-x-6 group">
+                            <div class="text-5xl text-[#C5442D] transition-transform group-active:rotate-12">☎</div>
+                            <div>
+                                <div class="text-xs text-neutral-400">REACH US DIRECTLY</div>
+                                <div class="font-mono text-3xl text-[#2C211B]">94 670 50800</div>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <!-- MAP -->
+                    <div class="mt-auto pt-8">
+                        <div class="map-container bg-neutral-200 h-64 rounded-3xl overflow-hidden relative">
+                            <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"
+                                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.058865197653!2d75.72168907612288!3d29.1491870753353!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3912322c8c2c3f5d%3A0x2f8d7d4a3e8c3f5d!2sHisar%2C%20Haryana!5e0!3m2!1sen!2sin!4v1738000000000!5m2!1sen!2sin"></iframe>
+                            <div class="absolute top-6 left-6 bg-white shadow rounded-2xl p-4 text-xs max-w-[150px]">
+                                <div class="flex items-center gap-x-2">
+                                    <span class="text-emerald-500">📍</span>
+                                    <span class="font-medium">Our Studio</span>
+                                </div>
+                                <div class="text-neutral-400 text-[10px] mt-3">Open Mon-Sat except Wednesday</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-[10px] mt-6 flex items-center justify-between text-neutral-400">
+                        <div>
+                            MON - TUE : 9:00 AM - 6:00 PM<br>
+                            WED : CLOSED<br>
+                            THU - SAT : 9:00 AM - 6:00 PM
+                        </div>
+                        <div class="text-right">
+                            SUNDAY<br>
+                            <span class="text-emerald-500">BY APPOINTMENT</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#2C211B] text-white pt-20 pb-8">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-y-12">
+                <!-- COL 1 -->
+                <div>
+                    <div class="flex items-center gap-x-3 text-white">
+                        <div class="w-8 h-8 bg-[#C54 42D] rounded-2xl flex items-center justify-center text-4xl">🏛️</div>
+                        <div class="heading-font text-4xl tracking-tighter">BUILD ART</div>
+                    </div>
+                    <div class="text-neutral-400 text-sm mt-6">
+                        Architects • Interior Designers •<br>Contractors
+                    </div>
+                    <div class="text-xs text-neutral-500 mt-12">
+                        © 2025 Build Art<br>
+                        All rights reserved
+                    </div>
+                </div>
+                
+                <!-- COL 2 -->
+                <div>
+                    <div class="uppercase text-neutral-400 text-xs mb-6">Company</div>
+                    <div class="flex flex-col gap-y-3 text-sm">
+                        <a href="#" class="hover:text-[#C54 42D]">Our Story</a>
+                        <a href="#" class="hover:text-[#C54 42D]">Team</a>
+                        <a href="#" class="hover:text-[#C54 42D]">Careers</a>
+                        <a href="#" class="hover:text-[#C54 42D]">Blog</a>
+                    </div>
+                </div>
+                
+                <!-- COL 3 -->
+                <div>
+                    <div class="uppercase text-neutral-400 text-xs mb-6">Services</div>
+                    <div class="flex flex-col gap-y-3 text-sm">
+                        <a href="#" onclick="smoothScrollTo('services');return false" class="hover:text-[#C54 42D]">Interior Design</a>
+                        <a href="#" onclick="smoothScrollTo('services');return false" class="hover:text-[#C54 42D]">3D Visualization</a>
+                        <a href="#" onclick="smoothScrollTo('services');return false" class="hover:text-[#C54 42D]">Full Construction</a>
+                        <a href="#" onclick="smoothScrollTo('services');return false" class="hover:text-[#C54 42D]">Vastu Planning</a>
+                    </div>
+                </div>
+                
+                <!-- COL 4 -->
+                <div>
+                    <div class="uppercase text-neutral-400 text-xs mb-6">Connect</div>
+                    <div class="flex flex-col gap-y-3 text-sm">
+                        <a href="#" class="hover:text-[#C54 42D]">Instagram</a>
+                        <a href="#" class="hover:text-[#C54 42D]">Facebook</a>
+                        <a href="#" class="hover:text-[#C54 42D]">Pinterest</a>
+                        <a href="#" class="hover:text-[#C54 42D]">WhatsApp</a>
+                    </div>
+                    
+                    <div class="mt-16">
+                        <div class="text-xs text-neutral-400">4.7 on Google</div>
+                        <div class="flex text-amber-400 text-lg mt-1">★★★★☆</div>
+                    </div>
+                </div>
+                
+                <!-- COL 5 -->
+                <div class="col-span-2 md:col-span-1">
+                    <div class="bg-[#3A2E26] rounded-3xl p-7 text-xs">
+                        <div class="flex justify-between items-center">
+                            <div>
+                                <div class="font-medium">Free consultation</div>
+                                <div class="text-neutral-400 text-[10px]">in our studio</div>
+                            </div>
+                            <button onclick="showBookingModal()" 
+                                    class="bg-[#C54 42D] text-white text-xs h-8 w-8 rounded-2xl flex items-center justify-center">→</button>
+                        </div>
+                        
+                        <div class="my-8 border border-dashed border-neutral-600"></div>
+                        
+                        <div class="text-xs leading-tight text-neutral-400">
+                            94670 50800<br>
+                            buildart.hisar@gmail.com
+                        </div>
+                        
+                        <div class="mt-10 text-[10px] text-neutral-500">
+                            SSB 17, Ganesh Market<br>Bhamashah Nagar<br>Hisar, Haryana
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-16 mt-20 border-t border-neutral-700 text-[10px] text-neutral-400 flex flex-col md:flex-row justify-between items-center gap-y-4">
+                <div>Made with passion for beautiful homes in Haryana</div>
+                <div class="flex items-center gap-x-6">
+                    <div class="cursor-pointer">PRIVACY</div>
+                    <div class="cursor-pointer">LEGAL</div>
+                    <div onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="flex items-center gap-x-2 cursor-pointer">
+                        <span>BACK TO TOP</span> 
+                        <span class="text-base">↑</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOOKING MODAL -->
+    <div onclick="if(event.target.id === 'booking-modal') hideBookingModal()" id="booking-modal" 
+         class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-[999]">
+        <div onclick="event.stopImmediatePropagation()" 
+             class="bg-white max-w-lg w-full mx-4 rounded-3xl overflow-hidden">
+            <!-- HEADER -->
+            <div class="px-8 pt-8 pb-6 border-b flex items-center justify-between">
+                <div class="heading-font text-3xl text-[#2C211B]">Book a visit</div>
+                <button onclick="hideBookingModal()" class="text-4xl leading-none text-neutral-300 hover:text-neutral-500">×</button>
+            </div>
+            
+            <div class="p-8">
+                <div class="text-sm mb-6 text-neutral-500">Choose a convenient time for your free 45-minute consultation</div>
+                
+                <div class="space-y-4">
+                    <div class="border border-neutral-200 rounded-3xl p-5 flex justify-between items-center cursor-pointer hover:border-[#C54 42D]">
+                        <div>
+                            <div class="font-medium">Tomorrow, 11:30 AM</div>
+                            <div class="text-xs text-emerald-500">In studio • 45 mins</div>
+                        </div>
+                        <div class="text-xs bg-emerald-100 text-emerald-700 px-6 py-3 rounded-3xl">AVAILABLE</div>
+                    </div>
+                    
+                    <div class="border border-neutral-200 rounded-3xl p-5 flex justify-between items-center cursor-pointer hover:border-[#C54 42D]">
+                        <div>
+                            <div class="font-medium">Jan 17, 4:00 PM</div>
+                            <div class="text-xs text-emerald-500">In studio • 45 mins</div>
+                        </div>
+                        <div class="text-xs bg-emerald-100 text-emerald-700 px-6 py-3 rounded-3xl">AVAILABLE</div>
+                    </div>
+                    
+                    <div class="border border-neutral-200 rounded-3xl p-5 flex justify-between items-center cursor-pointer hover:border-[#C54 42D]">
+                        <div>
+                            <div class="font-medium">Jan 20, 10:00 AM</div>
+                            <div class="text-xs text-neutral-400">Virtual call option</div>
+                        </div>
+                        <div class="text-xs bg-neutral-200 text-neutral-500 px-6 py-3 rounded-3xl">SELECT</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="bg-neutral-50 px-8 py-7 flex items-center justify-between text-sm">
+                <button onclick="hideBookingModal()" 
+                        class="uppercase text-xs font-medium text-neutral-400">Cancel</button>
+                <button onclick="confirmBooking()" 
+                        class="px-10 py-4 bg-[#C54 42D] text-white rounded-3xl">CONFIRM SLOT</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUCCESS TOAST -->
+    <div id="toast" class="hidden fixed bottom-6 right-6 bg-[#2C211B] text-white rounded-3xl shadow-2xl flex items-center px-5 py-4 gap-x-4">
+        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+        <div class="text-sm">Thank you!<br>Your message has been received.</div>
+    </div>
+
+    <script>
+        // Tailwind script run
+        function initializeTailwind() {
+            tailwind.config = {
+                content: [],
+                theme: {
+                    extend: {}
+                }
+            }
+        }
+        
+        // Smooth scroll
+        function smoothScrollTo(section) {
+            let el;
+            
+            switch(section) {
+                case 'about':
+                    el = document.getElementById('about');
+                    break;
+                case 'services':
+                    el = document.getElementById('services');
+                    break;
+                case 'process':
+                    el = document.getElementById('process');
+                    break;
+                case 'gallery':
+                    el = document.getElementById('gallery');
+                    break;
+                case 'testimonials':
+                    el = document.getElementById('testimonials');
+                    break;
+                case 'contact':
+                    el = document.getElementById('contact');
+                    break;
+                default:
+                    el = document.getElementById(section);
+            }
+            
+            if (el) {
+                const navHeight = 80;
+                const topOfElement = el.getBoundingClientRect().top + window.scrollY;
+                window.scroll({
+                    top: topOfElement - navHeight,
+                    behavior: "smooth"
+                });
+            }
+            
+            // Close mobile menu if open
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (!mobileMenu.classList.contains('hidden')) {
+                toggleMobileMenu();
+            }
+        }
+        
+        // Mobile menu
+        let mobileOpen = false;
+        
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('mobile-menu-btn');
+            
+            mobileOpen = !mobileOpen;
+            
+            if (mobileOpen) {
+                mobileMenu.classList.remove('hidden');
+                icon.innerHTML = `<i class="fa-solid fa-xmark"></i>`;
+            } else {
+                mobileMenu.classList.add('hidden');
+                icon.innerHTML = `<i class="fa-solid fa-bars"></i>`;
+            }
+        }
+        
+        // Testimonial slider
+        let currentSlide = 0;
+        const slideWidth = 100;
+        
+        function moveSlider() {
+            const track = document.getElementById('testimonial-track');
+            track.style.transform = `translateX(-${currentSlide * slideWidth}%)`;
+        }
+        
+        function nextTestimonial() {
+            currentSlide = (currentSlide + 1) % 3;
+            moveSlider();
+        }
+        
+        function prevTestimonial() {
+            currentSlide = (currentSlide - 1 + 3) % 3;
+            moveSlider();
+        }
+        
+        // Form handling
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            // Fake loading
+            const btn = e.target.querySelector('button[type="submit"]');
+            const originalText = btn.innerHTML;
+            btn.style.pointerEvents = 'none';
+            btn.innerHTML = `
+                <svg xmlns="http://www.w3.org/2000/svg" class="animate-spin h-4 w-4 mr-3" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
+                </svg>
+                SENDING...
+            `;
+            
+            setTimeout(() => {
+                btn.innerHTML = originalText;
+                btn.style.pointerEvents = 'all';
+                showToast();
+                e.target.reset();
+                
+                // Reset active tag
+                const tags = document.querySelectorAll('.project-type-tag');
+                tags.forEach((t, i) => {
+                    if (i === 0) t.classList.add('active', 'border-[#C54 42D]', 'bg-[#FEF3E9]');
+                    else t.classList.remove('active', 'border-[#C54 42D]', 'bg-[#FEF3E9]');
+                });
+            }, 1450);
+        }
+        
+        function showToast() {
+            const toast = document.getElementById('toast');
+            toast.classList.remove('hidden');
+            toast.style.transform = 'translateY(30px)';
+            toast.style.opacity = '0';
+            
+            // Animate in
+            setTimeout(() => {
+                toast.style.transitionDuration = '300ms';
+                toast.style.transform = 'translateY(0)';
+                toast.style.opacity = '1';
+            }, 10);
+            
+            // Hide automatically
+            setTimeout(() => {
+                toast.style.transitionDuration = '400ms';
+                toast.style.transform = 'translateY(40px)';
+                toast.style.opacity = '0';
+                
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                }, 400);
+            }, 4200);
+        }
+        
+        function selectProjectType(el) {
+            const tags = document.querySelectorAll('.project-type-tag');
+            tags.forEach(tag => {
+                tag.classList.remove('active', 'border-[#C54 42D]', 'bg-[#FEF3E9]');
+            });
+            el.classList.add('active', 'border-[#C54 42D]', 'bg-[#FEF3E9]');
+        }
+        
+        // Modal
+        function showBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.classList.remove('hidden');
+            modal.style.opacity = 0;
+            
+            setTimeout(() => {
+                modal.style.transitionDuration = '300ms';
+                modal.style.opacity = 1;
+            }, 10);
+            
+            // Disable scroll on body
+            document.documentElement.style.overflow = 'hidden';
+        }
+        
+        function hideBookingModal() {
+            const modal = document.getElementById('booking-modal');
+            modal.style.opacity = 0;
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                document.documentElement.style.overflow = 'visible';
+            }, 250);
+        }
+        
+        function confirmBooking() {
+            hideBookingModal();
+            
+            setTimeout(() => {
+                const toast = document.getElementById('toast');
+                toast.innerHTML = `
+                    <i class="fa-solid fa-calendar-check text-emerald-400"></i>
+                    <div class="text-sm">Appointment confirmed!<br>We'll call you shortly.</div>
+                `;
+                showToast();
+                
+                // Reset toast HTML
+                setTimeout(() => {
+                    toast.innerHTML = `
+                        <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                        <div class="text-sm">Thank you!<br>Your message has been received.</div>
+                    `;
+                }, 5000);
+            }, 800);
+        }
+        
+        function viewServiceDetail(n) {
+            const messages = [
+                "", 
+                "Interior design is our passion. We focus on creating functional and aesthetic living environments that reflect your personality.",
+                "Our architects integrate Vastu principles to bring balance, prosperity and positive energy into your home.",
+                "We ensure your structure is safe, sustainable and built to last for generations.",
+                "Our 3D team creates photorealistic renders and immersive VR tours before construction starts.",
+                "Accurate technical drawings ensure every contractor and vendor is on the same page.",
+                "We prepare all documentation required by local authorities for speedy approvals.",
+                "Our experienced contractors use premium materials and deliver projects on time."
+            ];
+            
+            const alertMsg = messages[n] || "This service is a core offering at Build Art. Contact us to discuss your needs.";
+            
+            const modalHTML = `
+                <div onclick="this.remove()" class="fixed inset-0 bg-black/60 z-[9999] flex items-center justify-center">
+                    <div onclick="event.stopImmediatePropagation()" 
+                         class="max-w-md bg-white rounded-3xl p-8">
+                        <div class="flex justify-end">
+                            <span onclick="this.closest('.fixed').remove()" class="text-4xl cursor-pointer text-neutral-200 hover:text-neutral-400">×</span>
+                        </div>
+                        <h3 class="heading-font text-4xl text-[#2C211B] mb-6">Service detail</h3>
+                        <p class="text-neutral-600">${alertMsg}</p>
+                        <button onclick="this.closest('.fixed').remove();smoothScrollTo('contact')" 
+                                class="mt-10 w-full py-6 text-center bg-[#C54 42D] text-white rounded-3xl text-sm font-medium">BOOK CONSULTATION FOR THIS SERVICE</button>
+                    </div>
+                </div>
+            `;
+            
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = modalHTML;
+            document.body.append(tempDiv.children[0]);
+        }
+        
+        function viewAllProjects() {
+            const toast = document.getElementById('toast');
+            toast.innerHTML = `
+                <i class="fa-solid fa-images text-sky-400"></i>
+                <div class="text-sm">Our full portfolio is available<br>at the studio. Schedule a visit.</div>
+            `;
+            showToast();
+            
+            setTimeout(() => {
+                toast.innerHTML = `
+                    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+                    <div class="text-sm">Thank you!<br>Your message has been received.</div>
+                `;
+            }, 3400);
+        }
+        
+        // Progress bar
+        function setupProgressBar() {
+            const progressBar = document.getElementById('progress-bar');
+            
+            window.addEventListener('scroll', () => {
+                const scrollTop = window.scrollY;
+                const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrollPercent = scrollTop / docHeight * 100;
+                progressBar.style.width = `${scrollPercent}%`;
+            });
+        }
+        
+        // Keyboard shortcuts
+        function handleKeys(e) {
+            if (e.metaKey && e.key === "k") {
+                e.preventDefault();
+                const modal = document.getElementById('booking-modal');
+                if (modal.classList.contains('hidden')) {
+                    showBookingModal();
+                } else {
+                    hideBookingModal();
+                }
+            }
+        }
+        
+        // Fake live visitor count (demo)
+        function liveVisitors() {
+            let count = 14;
+            const interval = setInterval(() => {
+                count = Math.floor(Math.random() * 4) + 13;
+            }, 8000);
+        }
+        
+        // Main initialization
+        function initialize() {
+            initializeTailwind();
+            setupProgressBar();
+            liveVisitors();
+            
+            // Attach mobile menu handler
+            const mobileBtn = document.getElementById('mobile-menu-btn');
+            mobileBtn.addEventListener('click', toggleMobileMenu);
+            
+            // Make all nav links prevent default and use smoothScroll
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    if (this.getAttribute('href') !== '#') {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href').substring(1);
+                        smoothScrollTo(targetId);
+                    }
+                });
+            });
+            
+            // Demo: pre-select first project type tag
+            setTimeout(() => {
+                const firstTag = document.querySelector('.project-type-tag');
+                if (firstTag) {
+                    firstTag.classList.add('active', 'border-[#C54 42D]', 'bg-[#FEF3E9]');
+                }
+            }, 1200);
+            
+            // Keyboard listener
+            document.addEventListener('keydown', handleKeys);
+            
+            // Make footer year dynamic
+            const yearSpans = document.querySelectorAll('.dynamic-year');
+            if (yearSpans.length) {
+                yearSpans.forEach(span => {
+                    span.textContent = new Date().getFullYear();
+                });
+            }
+            
+            // Click anywhere on hero to scroll to about
+            const hero = document.getElementById('hero');
+            hero.style.cursor = 'pointer';
+            hero.addEventListener('click', function(e) {
+                // Only if clicking on the large empty areas
+                if (e.target.id === 'hero' || e.target.tagName === 'HEADER') {
+                    smoothScrollTo('about');
+                }
+            });
+            
+            // Production ready message in console
+            console.log('%cBuild Art website ready. Fully responsive and modern. Contact 9467050800 for real projects in Hisar.', 'font-family:monospace;color:#C54 42D;font-size:10px');
+        }
+        
+        // Boot app
+        window.onload = initialize;
+    </script>
+</body>
+</html>
